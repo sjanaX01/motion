@@ -7,12 +7,14 @@ import { Footer } from '@/components/layout/footer';
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="min-h-screen bg-[#131313]">
       <Navbar />
       <Hero />
-      <Features />
+
+      {/* <Features />
       <FAQ />
-      <CallToAction />
+      <CallToAction /> */}
+      
       <Footer />
     </div>
   );
