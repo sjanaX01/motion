@@ -34,7 +34,7 @@ export function Navbar() {
                   </div>
                 </div>
               </div>
-              <h1 className="font-['Splash:Regular',_sans-serif] text-[20px] sm:text-[25px] lg:text-[30px] text-[#ffffff] hover:text-[#00ffff] transition-colors duration-300 cursor-pointer">
+              <h1 className="splash-regular text-[20px] sm:text-[25px] lg:text-[30px] text-[#ffffff] hover:text-[#00ffff] transition-colors duration-300 cursor-pointer">
                 Motion
               </h1>
             </div>
@@ -50,7 +50,7 @@ export function Navbar() {
 
           {/* Right side - Auth buttons */}
           <div className="flex items-center gap-3 sm:gap-4">
-            <Link href="/auth/login">
+            <Link href="/auth/signin">
               <button className="font-['Poppins:Medium',_sans-serif] text-[15px] text-[#ffffff] hover:opacity-80 hover:scale-105 transition-all duration-200 px-3 py-2 rounded-md hover:bg-[rgba(255,255,255,0.1)]">
                 Log in
               </button>

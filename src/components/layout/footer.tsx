@@ -36,7 +36,7 @@ export function Footer() {
                   <Star className="h-6 w-6 text-[#D9D9D9] fill-[#D9D9D9] rotate-[29.505deg] group-hover:text-[#00ffff] group-hover:fill-[#00ffff] group-hover:rotate-[389.505deg] transition-all duration-500" />
                 </div>
               </div>
-              <h3 className="font-['Splash:Regular',_sans-serif] text-[24px] text-[#ffffff] group-hover:text-[#00ffff] transition-colors duration-300">Motion</h3>
+              <h3 className="splash-regular text-[24px] text-[#ffffff] group-hover:text-[#00ffff] transition-colors duration-300">Motion</h3>
             </div>
             <p className="font-['Poppins:Regular',_sans-serif] text-[14px] text-[#ffffff] opacity-70 leading-relaxed max-w-[280px] hover:opacity-100 transition-opacity duration-300">
               Transforming equations into visual experiences with the power of generative AI. No limits to your creativity.
