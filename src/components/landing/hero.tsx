@@ -2,6 +2,7 @@
 
 import { useState, useRef } from "react";
 import { Lines } from "@/components/lines";
+import { Navbar } from "../layout/navbar";
 
 function HeroText() {
   const [isLoading, setIsLoading] = useState(false);
@@ -78,7 +79,7 @@ export function Hero() {
     <div className="bg-[#040404] min-h-screen relative overflow-hidden" data-name="Desktop - 1">
       {/* Background */}
       <div className="absolute inset-0 bg-[#131313]" />
-
+      <Navbar/>
       {/* Main content area */}
       <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-[109px]">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center min-h-[calc(100vh-140px)]">
